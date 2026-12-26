@@ -1,4 +1,4 @@
-[![Ризван Гаджикеримов · iOS Engineer](badges/rizvan-ios-badge.svg)](./index.html)
+[![Ризван Гаджикеримов · iOS Engineer](badges/rizvan-ios-badge.svg)](https://devrizvan13.github.io/rizvan-ios/)
 
 # Ризван Гаджикеримов · iOS Engineer
 
@@ -30,4 +30,6 @@ python3 -m http.server 3000 --bind 127.0.0.1
 
 ## Размещение
 
-Для статического хостинга используйте корень репозитория. На странице и в PDF есть личные контакты. Перед открытием публичного доступа проверьте также автономную копию.
+[Открыть портфолио на GitHub Pages](https://devrizvan13.github.io/rizvan-ios/)
+
+При обновлении ветки `main` [GitHub Actions](https://github.com/devRizvan13/rizvan-ios/actions/workflows/pages.yml) автоматически публикует сайт. Перечень файлов для публикации находится в [pages.yml](.github/workflows/pages.yml). Если добавляете файлы в корень проекта, включите их в команду копирования. Папки `assets/`, `fonts/` и `badges/` копируются целиком.
